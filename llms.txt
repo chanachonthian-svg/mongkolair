@@ -42,6 +42,8 @@
 - ช่างแอร์ปลวกแดง: https://chanachonthian-svg.github.io/mongkolair/area/pluak-daeng/
 - ช่างแอร์นิคมพัฒนา: https://chanachonthian-svg.github.io/mongkolair/area/nikhom-phatthana/
 
+- ช่างแอร์โขดหิน เนินสำลี (ต.เนินพระ): https://chanachonthian-svg.github.io/mongkolair/area/khod-hin-noen-samlee/
+
 ## หน้าบริการ
 - ล้างแอร์ระยอง: https://chanachonthian-svg.github.io/mongkolair/service/lang-air-rayong/
 - ซ่อมแอร์ระยอง: https://chanachonthian-svg.github.io/mongkolair/service/som-air-rayong/
