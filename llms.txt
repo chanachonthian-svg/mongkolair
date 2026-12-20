@@ -44,6 +44,13 @@
 
 - ช่างแอร์โขดหิน เนินสำลี (ต.เนินพระ): https://chanachonthian-svg.github.io/mongkolair/area/khod-hin-noen-samlee/
 
+- ช่างแอร์เขาไผ่ (ชุมชนเขาไผ่ มาบตาพุด ระยอง): https://chanachonthian-svg.github.io/mongkolair/area/khao-phai/
+- ช่างแอร์หนองแฟบ (ชุมชนหนองแฟบ มาบตาพุด ระยอง): https://chanachonthian-svg.github.io/mongkolair/area/nong-faeb/
+- ช่างแอร์ตากวน (ย่านตากวน มาบตาพุด ระยอง): https://chanachonthian-svg.github.io/mongkolair/area/ta-kuan/
+- ช่างแอร์มาบชลูด (ย่านมาบชลูด ต.เนินพระ อ.เมืองระยอง): https://chanachonthian-svg.github.io/mongkolair/area/map-chalut/
+- ช่างแอร์พลา (ต.พลา อ.บ้านฉาง ระยอง): https://chanachonthian-svg.github.io/mongkolair/area/phla/
+- ช่างแอร์มาบข่า (ต.มาบข่า อ.นิคมพัฒนา ระยอง): https://chanachonthian-svg.github.io/mongkolair/area/map-kha/
+
 ## หน้าบริการ
 - ล้างแอร์ระยอง: https://chanachonthian-svg.github.io/mongkolair/service/lang-air-rayong/
 - ซ่อมแอร์ระยอง: https://chanachonthian-svg.github.io/mongkolair/service/som-air-rayong/
