@@ -32,6 +32,12 @@
 - สำหรับเจ้าของบ้าน: https://chanachonthian-svg.github.io/mongkolair/#home-owners
 - พื้นที่บริการ: https://chanachonthian-svg.github.io/mongkolair/#service-area
 
+## ราคาเริ่มต้น
+- ล้างแอร์ เริ่มต้น 400 บาท/เครื่อง
+- ติดตั้งแอร์ เริ่มต้น 1,500 บาท/เครื่อง
+- ซ่อมเครื่องใช้ไฟฟ้า (ตู้เย็น เครื่องซักผ้า) เริ่มต้น 500 บาท ไม่รวมอะไหล่
+- ราคาจริงขึ้นกับหน้างาน แจ้งราคาก่อนลงมือทุกครั้ง: https://chanachonthian-svg.github.io/mongkolair/rakha/
+
 ## หน้าตามพื้นที่
 - ช่างแอร์มาบตาพุด: https://chanachonthian-svg.github.io/mongkolair/area/map-ta-phut/
 - ช่างแอร์เนินพระ: https://chanachonthian-svg.github.io/mongkolair/area/noen-phra/
